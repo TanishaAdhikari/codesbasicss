@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1><i class="fa-brands fa-github"></i> GitHub Profile Finder</h1>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter GitHub Username..."
+        >
+
+        <button id="searchBtn">
+            Search
+        </button>
+    </div>
+
+    <div id="profile" class="profile hidden">
+
+        <img id="avatar" src="" alt="Avatar">
+
+        <div class="profile-info">
+
+            <h2 id="name"></h2>
+
+            <p id="username"></p>
+
+            <p id="bio"></p>
+
+            <div class="stats">
+
+                <div>
+                    <h3 id="repos">0</h3>
+                    <span>Repositories</span>
+                </div>
+
+                <div>
+                    <h3 id="followers">0</h3>
+                    <span>Followers</span>
+                </div>
+
+                <div>
+                    <h3 id="following">0</h3>
+                    <span>Following</span>
+                </div>
+
+            </div>
+
+            <a id="profileLink" target="_blank">
+                Visit GitHub Profile
+            </a>
+
+        </div>
+
+    </div>
+
+    <div id="repoContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
